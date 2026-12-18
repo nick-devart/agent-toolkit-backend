@@ -1,0 +1,23 @@
+[
+  {
+    "coach_id": "C001",
+    "name": "Dr. Sarah Chen",
+    "email": "s.chen@alcovia.com",
+    "specialization": "STEM & College Prep",
+    "student_ids": ["ST001", "ST002", "ST007"]
+  },
+  {
+    "coach_id": "C002",
+    "name": "Mr. James Okafor",
+    "email": "j.okafor@alcovia.com",
+    "specialization": "Arts & Humanities",
+    "student_ids": ["ST003", "ST004", "ST008"]
+  },
+  {
+    "coach_id": "C003",
+    "name": "Ms. Priya Nair",
+    "email": "p.nair@alcovia.com",
+    "specialization": "Business & Leadership",
+    "student_ids": ["ST005", "ST006", "ST009"]
+  }
+]

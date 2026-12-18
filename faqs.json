@@ -1,0 +1,98 @@
+[
+  {
+    "faq_id": "FAQ001",
+    "question": "How do I reschedule a session?",
+    "answer": "You can reschedule a session by contacting your coach at least 24 hours in advance. Use the platform's reschedule tool or contact Alcovia support. Sessions can only be rescheduled to future dates. Past sessions cannot be rescheduled.",
+    "category": "sessions",
+    "tags": ["reschedule", "session", "booking", "change"],
+    "last_updated": "2026-11-01"
+  },
+  {
+    "faq_id": "FAQ002",
+    "question": "How often will I meet with my coach?",
+    "answer": "Most students meet with their coach once or twice per month. Session frequency depends on your roadmap goals and program tier. Your coach will work with you to establish a schedule that fits your needs.",
+    "category": "sessions",
+    "tags": ["coach", "meeting", "frequency", "schedule"],
+    "last_updated": "2026-10-15"
+  },
+  {
+    "faq_id": "FAQ003",
+    "question": "What is a roadmap?",
+    "answer": "A roadmap is a personalized plan created by your coach outlining your academic and extracurricular goals. It includes specific milestones and timelines to help you stay on track toward your college and career objectives.",
+    "category": "roadmap",
+    "tags": ["roadmap", "plan", "goals", "milestones"],
+    "last_updated": "2026-09-20"
+  },
+  {
+    "faq_id": "FAQ004",
+    "question": "How is my progress tracked?",
+    "answer": "Your coach logs progress notes after each session and when significant milestones are reached. You can review your progress history through the platform. Progress is tracked against the goals and milestones in your roadmap.",
+    "category": "progress",
+    "tags": ["progress", "tracking", "milestones", "log"],
+    "last_updated": "2026-10-01"
+  },
+  {
+    "faq_id": "FAQ005",
+    "question": "Can my parents see my progress?",
+    "answer": "Yes, parents linked to your account have access to your progress updates and session information. This helps keep families informed about your academic journey. If you have privacy concerns, speak with your coach.",
+    "category": "privacy",
+    "tags": ["parents", "privacy", "access", "progress"],
+    "last_updated": "2026-10-15"
+  },
+  {
+    "faq_id": "FAQ006",
+    "question": "How do I contact my coach between sessions?",
+    "answer": "You can reach your coach by sending a message through the Alcovia platform. For urgent matters, use the escalation feature to flag an issue for your coach. Coaches typically respond within 1-2 business days.",
+    "category": "communication",
+    "tags": ["contact", "coach", "message", "communication"],
+    "last_updated": "2026-11-10"
+  },
+  {
+    "faq_id": "FAQ007",
+    "question": "What happens if I miss a session?",
+    "answer": "If you miss a session without prior notice, it will be marked as a no-show. Multiple no-shows may affect your program standing. Contact your coach as soon as possible if you need to cancel or reschedule a session.",
+    "category": "sessions",
+    "tags": ["missed", "no-show", "cancel", "session"],
+    "last_updated": "2026-10-20"
+  },
+  {
+    "faq_id": "FAQ008",
+    "question": "How do college application deadlines work?",
+    "answer": "College application deadlines vary by school and application type. Early Decision (ED) deadlines are typically November 1 or 15. Regular Decision deadlines are usually January 1 or 15. Your coach will help you track and meet all relevant deadlines.",
+    "category": "college_prep",
+    "tags": ["college", "application", "deadline", "early decision"],
+    "last_updated": "2026-09-01"
+  },
+  {
+    "faq_id": "FAQ009",
+    "question": "Can I change my coach?",
+    "answer": "Coach reassignments are possible under certain circumstances. If you feel your current coach is not the right fit, contact Alcovia support to discuss your options. Coach changes are subject to availability.",
+    "category": "general",
+    "tags": ["coach", "change", "reassignment", "support"],
+    "last_updated": "2026-10-05"
+  },
+  {
+    "faq_id": "FAQ010",
+    "question": "What is the escalation process?",
+    "answer": "Escalation is used to flag urgent concerns or issues that require coach attention between scheduled sessions. Submit an escalation with a clear reason and summary. The coach will review it and follow up. Escalations are not immediate notifications - coaches review them during their next check-in period.",
+    "category": "communication",
+    "tags": ["escalation", "urgent", "flag", "coach", "concern"],
+    "last_updated": "2026-11-15"
+  },
+  {
+    "faq_id": "FAQ011",
+    "question": "How do SAT scores affect college admissions?",
+    "answer": "SAT scores are one of many factors in college admissions. Many schools have adopted test-optional policies. Your coach will advise whether submitting scores strengthens your application based on your target schools' policies and your score relative to their averages.",
+    "category": "college_prep",
+    "tags": ["SAT", "scores", "admissions", "test-optional"],
+    "last_updated": "2026-10-10"
+  },
+  {
+    "faq_id": "FAQ012",
+    "question": "What should I bring to a coaching session?",
+    "answer": "Bring any recent test results, graded assignments, or progress updates relevant to your goals. Have your roadmap accessible and come prepared with questions or topics you want to discuss. Sessions are most productive when you are prepared.",
+    "category": "sessions",
+    "tags": ["session", "prepare", "bring", "coaching"],
+    "last_updated": "2026-09-15"
+  }
+]

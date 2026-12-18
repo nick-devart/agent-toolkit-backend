@@ -1,0 +1,222 @@
+[
+  {
+    "session_id": "SES001",
+    "student_id": "ST001",
+    "coach_id": "C001",
+    "scheduled_datetime": "2026-12-20T14:00:00Z",
+    "status": "scheduled",
+    "type": "coaching",
+    "notes": "Review SAT prep progress and college list",
+    "duration_minutes": 60
+  },
+  {
+    "session_id": "SES002",
+    "student_id": "ST001",
+    "coach_id": "C001",
+    "scheduled_datetime": "2026-11-15T14:00:00Z",
+    "status": "completed",
+    "type": "coaching",
+    "notes": "Discussed extracurricular activities and essay topics",
+    "duration_minutes": 60
+  },
+  {
+    "session_id": "SES003",
+    "student_id": "ST001",
+    "coach_id": "C001",
+    "scheduled_datetime": "2027-01-10T14:00:00Z",
+    "status": "scheduled",
+    "type": "review",
+    "notes": "Post-SAT debrief and next steps",
+    "duration_minutes": 45
+  },
+  {
+    "session_id": "SES004",
+    "student_id": "ST002",
+    "coach_id": "C001",
+    "scheduled_datetime": "2026-12-19T10:00:00Z",
+    "status": "scheduled",
+    "type": "coaching",
+    "notes": "AP Physics unit 2 preparation",
+    "duration_minutes": 60
+  },
+  {
+    "session_id": "SES005",
+    "student_id": "ST002",
+    "coach_id": "C001",
+    "scheduled_datetime": "2026-11-20T10:00:00Z",
+    "status": "completed",
+    "type": "coaching",
+    "notes": "Reviewed unit 1 exam results",
+    "duration_minutes": 60
+  },
+  {
+    "session_id": "SES006",
+    "student_id": "ST003",
+    "coach_id": "C002",
+    "scheduled_datetime": "2026-12-22T15:00:00Z",
+    "status": "scheduled",
+    "type": "coaching",
+    "notes": "Portfolio review session",
+    "duration_minutes": 90
+  },
+  {
+    "session_id": "SES007",
+    "student_id": "ST003",
+    "coach_id": "C002",
+    "scheduled_datetime": "2026-11-10T15:00:00Z",
+    "status": "completed",
+    "type": "coaching",
+    "notes": "Initial portfolio planning",
+    "duration_minutes": 60
+  },
+  {
+    "session_id": "SES008",
+    "student_id": "ST004",
+    "coach_id": "C002",
+    "scheduled_datetime": "2026-12-18T09:00:00Z",
+    "status": "scheduled",
+    "type": "coaching",
+    "notes": "Early decision application review",
+    "duration_minutes": 60
+  },
+  {
+    "session_id": "SES009",
+    "student_id": "ST004",
+    "coach_id": "C002",
+    "scheduled_datetime": "2026-11-14T09:00:00Z",
+    "status": "completed",
+    "type": "coaching",
+    "notes": "Finalized early decision college",
+    "duration_minutes": 75
+  },
+  {
+    "session_id": "SES010",
+    "student_id": "ST005",
+    "coach_id": "C003",
+    "scheduled_datetime": "2026-12-21T11:00:00Z",
+    "status": "scheduled",
+    "type": "coaching",
+    "notes": "Student council preparations",
+    "duration_minutes": 60
+  },
+  {
+    "session_id": "SES011",
+    "student_id": "ST005",
+    "coach_id": "C003",
+    "scheduled_datetime": "2026-10-05T11:00:00Z",
+    "status": "completed",
+    "type": "coaching",
+    "notes": "Leadership workshop debrief",
+    "duration_minutes": 60
+  },
+  {
+    "session_id": "SES012",
+    "student_id": "ST006",
+    "coach_id": "C003",
+    "scheduled_datetime": "2026-12-23T13:00:00Z",
+    "status": "scheduled",
+    "type": "coaching",
+    "notes": "Club growth strategy discussion",
+    "duration_minutes": 60
+  },
+  {
+    "session_id": "SES013",
+    "student_id": "ST006",
+    "coach_id": "C003",
+    "scheduled_datetime": "2026-11-01T13:00:00Z",
+    "status": "completed",
+    "type": "review",
+    "notes": "Reviewed club business plan",
+    "duration_minutes": 60
+  },
+  {
+    "session_id": "SES014",
+    "student_id": "ST007",
+    "coach_id": "C001",
+    "scheduled_datetime": "2026-12-19T16:00:00Z",
+    "status": "scheduled",
+    "type": "coaching",
+    "notes": "Study schedule review",
+    "duration_minutes": 45
+  },
+  {
+    "session_id": "SES015",
+    "student_id": "ST007",
+    "coach_id": "C001",
+    "scheduled_datetime": "2026-11-25T16:00:00Z",
+    "status": "completed",
+    "type": "coaching",
+    "notes": "Mid-term review",
+    "duration_minutes": 60
+  },
+  {
+    "session_id": "SES016",
+    "student_id": "ST008",
+    "coach_id": "C002",
+    "scheduled_datetime": "2026-12-20T09:00:00Z",
+    "status": "scheduled",
+    "type": "coaching",
+    "notes": "Internship application review",
+    "duration_minutes": 60
+  },
+  {
+    "session_id": "SES017",
+    "student_id": "ST008",
+    "coach_id": "C002",
+    "scheduled_datetime": "2026-10-15T09:00:00Z",
+    "status": "completed",
+    "type": "coaching",
+    "notes": "Resume building session",
+    "duration_minutes": 90
+  },
+  {
+    "session_id": "SES018",
+    "student_id": "ST009",
+    "coach_id": "C003",
+    "scheduled_datetime": "2026-12-24T14:00:00Z",
+    "status": "scheduled",
+    "type": "coaching",
+    "notes": "Blog post planning",
+    "duration_minutes": 60
+  },
+  {
+    "session_id": "SES019",
+    "student_id": "ST009",
+    "coach_id": "C003",
+    "scheduled_datetime": "2026-09-20T14:00:00Z",
+    "status": "completed",
+    "type": "coaching",
+    "notes": "LinkedIn profile review",
+    "duration_minutes": 45
+  },
+  {
+    "session_id": "SES020",
+    "student_id": "ST001",
+    "coach_id": "C001",
+    "scheduled_datetime": "2026-10-01T14:00:00Z",
+    "status": "completed",
+    "type": "coaching",
+    "notes": "Initial onboarding and goal setting",
+    "duration_minutes": 90
+  },
+  {
+    "session_id": "SES021",
+    "student_id": "ST002",
+    "coach_id": "C001",
+    "scheduled_datetime": "2027-01-15T10:00:00Z",
+    "status": "scheduled",
+    "type": "review",
+    "notes": "AP Physics unit 2 exam debrief",
+    "duration_minutes": 60
+  },
+  {
+    "session_id": "SES022",
+    "student_id": "ST004",
+    "coach_id": "C002",
+    "scheduled_datetime": "2027-01-05T09:00:00Z",
+    "status": "scheduled",
+    "type": "review",
+    "notes": "Final application review",
+    "duration_minutes": 60
+  }
+]

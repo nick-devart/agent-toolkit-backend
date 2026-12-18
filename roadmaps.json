@@ -1,0 +1,157 @@
+[
+  {
+    "roadmap_id": "RM001",
+    "student_id": "ST001",
+    "title": "Alice's College Prep Roadmap",
+    "goals": [
+      {
+        "goal_id": "G001",
+        "title": "Strengthen SAT scores",
+        "status": "in_progress",
+        "milestones": [
+          {"milestone_id": "M001", "title": "Complete diagnostic test", "status": "completed", "due_date": "2026-09-01"},
+          {"milestone_id": "M002", "title": "Finish math prep module", "status": "completed", "due_date": "2026-10-15"},
+          {"milestone_id": "M003", "title": "Take official SAT", "status": "pending", "due_date": "2027-01-20"}
+        ]
+      },
+      {
+        "goal_id": "G002",
+        "title": "Build extracurricular portfolio",
+        "status": "in_progress",
+        "milestones": [
+          {"milestone_id": "M004", "title": "Join debate club", "status": "completed", "due_date": "2026-09-15"},
+          {"milestone_id": "M005", "title": "Lead one community project", "status": "in_progress", "due_date": "2027-02-01"}
+        ]
+      }
+    ]
+  },
+  {
+    "roadmap_id": "RM002",
+    "student_id": "ST002",
+    "title": "Bob's STEM Track",
+    "goals": [
+      {
+        "goal_id": "G003",
+        "title": "Complete AP Physics",
+        "status": "in_progress",
+        "milestones": [
+          {"milestone_id": "M006", "title": "Pass unit 1 exam", "status": "completed", "due_date": "2026-10-01"},
+          {"milestone_id": "M007", "title": "Pass unit 2 exam", "status": "in_progress", "due_date": "2027-01-15"}
+        ]
+      }
+    ]
+  },
+  {
+    "roadmap_id": "RM003",
+    "student_id": "ST003",
+    "title": "Carol's Arts Portfolio",
+    "goals": [
+      {
+        "goal_id": "G004",
+        "title": "Develop visual arts portfolio",
+        "status": "in_progress",
+        "milestones": [
+          {"milestone_id": "M008", "title": "Complete 5 portfolio pieces", "status": "in_progress", "due_date": "2027-03-01"},
+          {"milestone_id": "M009", "title": "Submit to regional competition", "status": "pending", "due_date": "2027-04-15"}
+        ]
+      }
+    ]
+  },
+  {
+    "roadmap_id": "RM004",
+    "student_id": "ST004",
+    "title": "David's Senior Year Plan",
+    "goals": [
+      {
+        "goal_id": "G005",
+        "title": "Complete college applications",
+        "status": "in_progress",
+        "milestones": [
+          {"milestone_id": "M010", "title": "Finalize college list", "status": "completed", "due_date": "2026-11-01"},
+          {"milestone_id": "M011", "title": "Submit early decision application", "status": "completed", "due_date": "2026-11-15"},
+          {"milestone_id": "M012", "title": "Submit remaining applications", "status": "pending", "due_date": "2027-01-01"}
+        ]
+      }
+    ]
+  },
+  {
+    "roadmap_id": "RM005",
+    "student_id": "ST005",
+    "title": "Emma's Leadership Development",
+    "goals": [
+      {
+        "goal_id": "G006",
+        "title": "Develop leadership skills",
+        "status": "in_progress",
+        "milestones": [
+          {"milestone_id": "M013", "title": "Complete leadership workshop", "status": "completed", "due_date": "2026-10-01"},
+          {"milestone_id": "M014", "title": "Take on student council role", "status": "in_progress", "due_date": "2027-01-01"}
+        ]
+      }
+    ]
+  },
+  {
+    "roadmap_id": "RM006",
+    "student_id": "ST006",
+    "title": "Frank's Business Track",
+    "goals": [
+      {
+        "goal_id": "G007",
+        "title": "Start school entrepreneurship club",
+        "status": "completed",
+        "milestones": [
+          {"milestone_id": "M015", "title": "Write business plan", "status": "completed", "due_date": "2026-09-20"},
+          {"milestone_id": "M016", "title": "Recruit 10 members", "status": "completed", "due_date": "2026-10-15"}
+        ]
+      }
+    ]
+  },
+  {
+    "roadmap_id": "RM007",
+    "student_id": "ST007",
+    "title": "Grace's Academic Foundation",
+    "goals": [
+      {
+        "goal_id": "G008",
+        "title": "Improve GPA to 3.8",
+        "status": "in_progress",
+        "milestones": [
+          {"milestone_id": "M017", "title": "Establish study schedule", "status": "completed", "due_date": "2026-09-05"},
+          {"milestone_id": "M018", "title": "Achieve 3.6 GPA this semester", "status": "in_progress", "due_date": "2027-01-20"}
+        ]
+      }
+    ]
+  },
+  {
+    "roadmap_id": "RM008",
+    "student_id": "ST008",
+    "title": "Henry's Senior Transitions",
+    "goals": [
+      {
+        "goal_id": "G009",
+        "title": "Secure internship for summer",
+        "status": "in_progress",
+        "milestones": [
+          {"milestone_id": "M019", "title": "Build resume", "status": "completed", "due_date": "2026-11-01"},
+          {"milestone_id": "M020", "title": "Apply to 5 internships", "status": "in_progress", "due_date": "2027-01-31"}
+        ]
+      }
+    ]
+  },
+  {
+    "roadmap_id": "RM009",
+    "student_id": "ST009",
+    "title": "Iris's Personal Branding",
+    "goals": [
+      {
+        "goal_id": "G010",
+        "title": "Build online presence",
+        "status": "in_progress",
+        "milestones": [
+          {"milestone_id": "M021", "title": "Create LinkedIn profile", "status": "completed", "due_date": "2026-10-01"},
+          {"milestone_id": "M022", "title": "Publish 3 blog posts", "status": "in_progress", "due_date": "2027-02-01"}
+        ]
+      }
+    ]
+  }
+]

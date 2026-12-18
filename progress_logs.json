@@ -1,0 +1,186 @@
+[
+  {
+    "log_id": "PL001",
+    "student_id": "ST001",
+    "date": "2026-10-01",
+    "category": "academic",
+    "note": "Completed diagnostic SAT test. Score: 1180. Areas for improvement: math algebra and reading comprehension.",
+    "logged_by": "C001"
+  },
+  {
+    "log_id": "PL002",
+    "student_id": "ST001",
+    "date": "2026-10-15",
+    "category": "academic",
+    "note": "Finished math prep module. Practice test score improved to 620 on math section.",
+    "logged_by": "C001"
+  },
+  {
+    "log_id": "PL003",
+    "student_id": "ST001",
+    "date": "2026-11-15",
+    "category": "extracurricular",
+    "note": "Joined debate club. Participated in first practice debate. Showed good critical thinking.",
+    "logged_by": "C001"
+  },
+  {
+    "log_id": "PL004",
+    "student_id": "ST001",
+    "date": "2026-12-01",
+    "category": "academic",
+    "note": "SAT prep nearly complete. Projected score 1320 based on mock tests.",
+    "logged_by": "C001"
+  },
+  {
+    "log_id": "PL005",
+    "student_id": "ST002",
+    "date": "2026-10-10",
+    "category": "academic",
+    "note": "AP Physics unit 1 exam completed with a score of 87/100. Strong understanding of mechanics.",
+    "logged_by": "C001"
+  },
+  {
+    "log_id": "PL006",
+    "student_id": "ST002",
+    "date": "2026-11-20",
+    "category": "academic",
+    "note": "Beginning unit 2 (electricity). Student is engaged and asking good questions.",
+    "logged_by": "C001"
+  },
+  {
+    "log_id": "PL007",
+    "student_id": "ST002",
+    "date": "2026-12-10",
+    "category": "general",
+    "note": "Overall progress is on track. Recommend additional problem sets before unit 2 exam.",
+    "logged_by": "C001"
+  },
+  {
+    "log_id": "PL008",
+    "student_id": "ST003",
+    "date": "2026-10-20",
+    "category": "extracurricular",
+    "note": "Completed 2 portfolio pieces. Quality is high - watercolor and digital illustration.",
+    "logged_by": "C002"
+  },
+  {
+    "log_id": "PL009",
+    "student_id": "ST003",
+    "date": "2026-11-25",
+    "category": "extracurricular",
+    "note": "Portfolio now has 4 pieces. Encouraged to diversify mediums.",
+    "logged_by": "C002"
+  },
+  {
+    "log_id": "PL010",
+    "student_id": "ST004",
+    "date": "2026-10-28",
+    "category": "academic",
+    "note": "College list finalized: 3 reach, 4 target, 3 safety schools.",
+    "logged_by": "C002"
+  },
+  {
+    "log_id": "PL011",
+    "student_id": "ST004",
+    "date": "2026-11-14",
+    "category": "academic",
+    "note": "Early decision application submitted to first-choice university. Essays were strong.",
+    "logged_by": "C002"
+  },
+  {
+    "log_id": "PL012",
+    "student_id": "ST004",
+    "date": "2026-12-05",
+    "category": "general",
+    "note": "Early decision response expected mid-December. Continuing to prepare remaining applications.",
+    "logged_by": "C002"
+  },
+  {
+    "log_id": "PL013",
+    "student_id": "ST005",
+    "date": "2026-10-02",
+    "category": "extracurricular",
+    "note": "Completed 2-day leadership workshop. Received positive feedback from facilitators.",
+    "logged_by": "C003"
+  },
+  {
+    "log_id": "PL014",
+    "student_id": "ST005",
+    "date": "2026-11-10",
+    "category": "extracurricular",
+    "note": "Running for student council treasurer. Campaign is well organized.",
+    "logged_by": "C003"
+  },
+  {
+    "log_id": "PL015",
+    "student_id": "ST006",
+    "date": "2026-09-25",
+    "category": "extracurricular",
+    "note": "Business plan drafted for entrepreneurship club. Clear goals and structure.",
+    "logged_by": "C003"
+  },
+  {
+    "log_id": "PL016",
+    "student_id": "ST006",
+    "date": "2026-10-20",
+    "category": "extracurricular",
+    "note": "Club officially launched with 12 founding members. Exceeds target.",
+    "logged_by": "C003"
+  },
+  {
+    "log_id": "PL017",
+    "student_id": "ST006",
+    "date": "2026-11-15",
+    "category": "general",
+    "note": "Club held its first event - a pitch competition. Frank presented confidently.",
+    "logged_by": "C003"
+  },
+  {
+    "log_id": "PL018",
+    "student_id": "ST007",
+    "date": "2026-09-10",
+    "category": "academic",
+    "note": "Study schedule established. Allocating 2 hours nightly to coursework.",
+    "logged_by": "C001"
+  },
+  {
+    "log_id": "PL019",
+    "student_id": "ST007",
+    "date": "2026-11-28",
+    "category": "academic",
+    "note": "Mid-term grades: GPA 3.5. Good improvement from 3.1 at start of term.",
+    "logged_by": "C001"
+  },
+  {
+    "log_id": "PL020",
+    "student_id": "ST008",
+    "date": "2026-11-05",
+    "category": "career",
+    "note": "Resume completed and reviewed. Highlights robotics club and volunteer work.",
+    "logged_by": "C002"
+  },
+  {
+    "log_id": "PL021",
+    "student_id": "ST008",
+    "date": "2026-12-01",
+    "category": "career",
+    "note": "Applied to 2 internships so far. Following up with 3 more applications this month.",
+    "logged_by": "C002"
+  },
+  {
+    "log_id": "PL022",
+    "student_id": "ST009",
+    "date": "2026-10-05",
+    "category": "general",
+    "note": "LinkedIn profile created and optimized. 50+ connections in first week.",
+    "logged_by": "C003"
+  },
+  {
+    "log_id": "PL023",
+    "student_id": "ST009",
+    "date": "2026-11-20",
+    "category": "general",
+    "note": "First blog post published on personal branding. 200+ reads in first week.",
+    "logged_by": "C003"
+  }
+]

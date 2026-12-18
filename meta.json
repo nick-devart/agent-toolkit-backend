@@ -1,0 +1,6 @@
+{
+  "current_datetime": "2026-12-18T10:00:00Z",
+  "timezone": "UTC",
+  "version": "1.0",
+  "note": "This timestamp is the application reference clock. Never use the OS clock."
+}

@@ -1,0 +1,249 @@
+{
+  "list_students": {
+    "request": {
+      "caller_id": "P001",
+      "role": "parent",
+      "args": {}
+    },
+    "expected_response": {
+      "ok": true,
+      "data": {
+        "students": [
+          {
+            "student_id": "ST001",
+            "name": "Alice Johnson",
+            "grade": 10
+          },
+          {
+            "student_id": "ST010",
+            "name": "Jack Thomas",
+            "grade": 11
+          }
+        ]
+      }
+    }
+  },
+  "list_students_teen": {
+    "request": {
+      "caller_id": "ST001",
+      "role": "teen",
+      "args": {}
+    },
+    "expected_response": {
+      "ok": true,
+      "data": {
+        "students": [
+          {
+            "student_id": "ST001",
+            "name": "Alice Johnson",
+            "grade": 10
+          }
+        ]
+      }
+    }
+  },
+  "list_students_name_filter": {
+    "request": {
+      "caller_id": "C001",
+      "role": "coach",
+      "args": {
+        "name": "alice"
+      }
+    },
+    "expected_response": {
+      "ok": true,
+      "data": {
+        "students": [
+          {
+            "student_id": "ST001",
+            "name": "Alice Johnson",
+            "grade": 10
+          }
+        ]
+      }
+    }
+  },
+  "get_roadmap": {
+    "request": {
+      "caller_id": "P001",
+      "role": "parent",
+      "args": {
+        "student_id": "ST001"
+      }
+    },
+    "expected_response": {
+      "ok": true,
+      "data": {
+        "roadmap_id": "RM001",
+        "student_id": "ST001",
+        "title": "Alice's College Prep Roadmap",
+        "goals": []
+      }
+    }
+  },
+  "list_sessions": {
+    "request": {
+      "caller_id": "ST001",
+      "role": "teen",
+      "args": {
+        "student_id": "ST001"
+      }
+    },
+    "expected_response": {
+      "ok": true,
+      "data": {
+        "sessions": []
+      }
+    }
+  },
+  "list_sessions_upcoming": {
+    "request": {
+      "caller_id": "ST001",
+      "role": "teen",
+      "args": {
+        "student_id": "ST001",
+        "status": "upcoming"
+      }
+    },
+    "expected_response": {
+      "ok": true,
+      "data": {
+        "sessions": [
+          {
+            "session_id": "SES001",
+            "student_id": "ST001",
+            "scheduled_datetime": "2026-12-20T14:00:00Z",
+            "status": "scheduled",
+            "type": "coaching"
+          }
+        ]
+      }
+    }
+  },
+  "get_progress": {
+    "request": {
+      "caller_id": "ST001",
+      "role": "teen",
+      "args": {
+        "student_id": "ST001"
+      }
+    },
+    "expected_response": {
+      "ok": true,
+      "data": {
+        "progress": []
+      }
+    }
+  },
+  "search_faqs": {
+    "request": {
+      "caller_id": "P001",
+      "role": "parent",
+      "args": {
+        "query": "reschedule session"
+      }
+    },
+    "expected_response": {
+      "ok": true,
+      "data": {
+        "results": [
+          {
+            "faq_id": "FAQ001",
+            "question": "How do I reschedule a session?",
+            "answer": "You can reschedule a session by contacting your coach..."
+          }
+        ]
+      }
+    }
+  },
+  "search_faqs_no_match": {
+    "request": {
+      "caller_id": "P001",
+      "role": "parent",
+      "args": {
+        "query": "xyzzy completely unrelated nonsense query"
+      }
+    },
+    "expected_response": {
+      "ok": true,
+      "data": {
+        "results": [],
+        "message": "No matching FAQs found for the given query."
+      }
+    }
+  },
+  "reschedule_session": {
+    "request": {
+      "caller_id": "P001",
+      "role": "parent",
+      "args": {
+        "session_id": "SES001",
+        "new_datetime": "2026-12-27T14:00:00Z"
+      }
+    },
+    "expected_response": {
+      "ok": true,
+      "data": {
+        "session_id": "SES001",
+        "previous_datetime": "2026-12-20T14:00:00Z",
+        "new_datetime": "2026-12-27T14:00:00Z",
+        "message": "Session successfully rescheduled."
+      }
+    }
+  },
+  "escalate_to_coach": {
+    "request": {
+      "caller_id": "P001",
+      "role": "parent",
+      "args": {
+        "student_id": "ST001",
+        "reason": "Academic concern",
+        "summary": "Alice seems stressed about SAT preparation and may need additional support."
+      }
+    },
+    "expected_response": {
+      "ok": true,
+      "data": {
+        "escalation_id": "ESC001",
+        "student_id": "ST001",
+        "coach_id": "C001",
+        "status": "pending_review",
+        "message": "Escalation recorded. The coach will review it at their next check-in."
+      }
+    }
+  },
+  "log_feedback": {
+    "request": {
+      "caller_id": "P001",
+      "role": "parent",
+      "args": {
+        "student_id": "ST001",
+        "text": "Very happy with the coaching sessions. Alice is showing real improvement in her study habits."
+      }
+    },
+    "expected_response": {
+      "ok": true,
+      "data": {
+        "feedback_id": "FB001",
+        "student_id": "ST001",
+        "message": "Feedback recorded successfully."
+      }
+    }
+  },
+  "forbidden_example": {
+    "request": {
+      "caller_id": "P002",
+      "role": "parent",
+      "args": {
+        "student_id": "ST001"
+      }
+    },
+    "expected_response": {
+      "ok": false,
+      "error": {
+        "code": "forbidden",
+        "message": "You do not have permission to access this student's data."
+      }
+    }
+  }
+}

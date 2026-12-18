@@ -1,0 +1,82 @@
+[
+  {
+    "student_id": "ST001",
+    "name": "Alice Johnson",
+    "email": "alice.j@example.com",
+    "grade": 10,
+    "coach_id": "C001",
+    "parent_ids": ["P001"]
+  },
+  {
+    "student_id": "ST002",
+    "name": "Bob Martinez",
+    "email": "bob.m@example.com",
+    "grade": 11,
+    "coach_id": "C001",
+    "parent_ids": ["P002"]
+  },
+  {
+    "student_id": "ST003",
+    "name": "Carol Williams",
+    "email": "carol.w@example.com",
+    "grade": 9,
+    "coach_id": "C002",
+    "parent_ids": ["P003"]
+  },
+  {
+    "student_id": "ST004",
+    "name": "David Lee",
+    "email": "david.l@example.com",
+    "grade": 12,
+    "coach_id": "C002",
+    "parent_ids": ["P004"]
+  },
+  {
+    "student_id": "ST005",
+    "name": "Emma Brown",
+    "email": "emma.b@example.com",
+    "grade": 10,
+    "coach_id": "C003",
+    "parent_ids": ["P005", "P006"]
+  },
+  {
+    "student_id": "ST006",
+    "name": "Frank Davis",
+    "email": "frank.d@example.com",
+    "grade": 11,
+    "coach_id": "C003",
+    "parent_ids": ["P007"]
+  },
+  {
+    "student_id": "ST007",
+    "name": "Grace Wilson",
+    "email": "grace.w@example.com",
+    "grade": 9,
+    "coach_id": "C001",
+    "parent_ids": ["P008"]
+  },
+  {
+    "student_id": "ST008",
+    "name": "Henry Taylor",
+    "email": "henry.t@example.com",
+    "grade": 12,
+    "coach_id": "C002",
+    "parent_ids": ["P009"]
+  },
+  {
+    "student_id": "ST009",
+    "name": "Iris Anderson",
+    "email": "iris.a@example.com",
+    "grade": 10,
+    "coach_id": "C003",
+    "parent_ids": ["P010"]
+  },
+  {
+    "student_id": "ST010",
+    "name": "Jack Thomas",
+    "email": "jack.t@example.com",
+    "grade": 11,
+    "coach_id": null,
+    "parent_ids": ["P001"]
+  }
+]
